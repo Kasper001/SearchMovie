@@ -1,0 +1,1 @@
+import{_ as e}from"./ContentList-h46ZciFl.js";import{c as a,a as o,o as s}from"./index-LLrAkKJW.js";const t={class:"main"},i={__name:"MoviesPage",setup(c){return(_,r)=>(s(),a("main",t,[o(e,{type:"movie"})]))}};export{i as default};

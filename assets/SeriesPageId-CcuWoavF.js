@@ -1,0 +1,1 @@
+import{_ as a}from"./Single-k7CDSLAa.js";import{c as t,a as s,o}from"./index-LLrAkKJW.js";const r={class:"main"},_={__name:"SeriesPageId",props:{id:Number},setup(e){return(c,i)=>(o(),t("main",r,[s(a,{id:e.id,type:"tv"},null,8,["id"])]))}};export{_ as default};

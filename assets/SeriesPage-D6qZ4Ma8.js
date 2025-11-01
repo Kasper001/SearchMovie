@@ -1,0 +1,1 @@
+import{_ as e}from"./ContentList-h46ZciFl.js";import{c as a,a as t,o as s}from"./index-LLrAkKJW.js";const o={class:"main"},i={__name:"SeriesPage",setup(c){return(r,_)=>(s(),a("main",o,[t(e,{type:"tv"})]))}};export{i as default};

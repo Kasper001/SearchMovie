@@ -1,0 +1,1 @@
+import{_ as a}from"./Single-k7CDSLAa.js";import{c as o,a as s,o as t}from"./index-LLrAkKJW.js";const c={class:"main"},_={__name:"MoviesPageId",props:{id:Number},setup(e){return(i,r)=>(t(),o("main",c,[s(a,{id:e.id,type:"movie"},null,8,["id"])]))}};export{_ as default};
